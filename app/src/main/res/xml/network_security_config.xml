@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Aquí va la IP del Arduino -->
+        <domain includeSubdomains="true">10.242.24.60</domain>
+    </domain-config>
+</network-security-config>
